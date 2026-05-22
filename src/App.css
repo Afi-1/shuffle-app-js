@@ -1,0 +1,285 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+}
+
+.container {
+  max-height: 100vh;
+  border: #333 solid 5px;
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+     transition: 0.6s;
+  padding: 30px;
+    background: #f4f6fb;
+  position: relative;
+}
+.container.dark {
+   border:  #f107a3 solid 5px;
+  background: #121212;
+  color: palevioletred;
+   transition: 0.6s;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 40px;
+  color: palevioletred;
+}
+
+.flashcard {
+  width: 600px;
+  height: 350px;
+
+  perspective: 1000px;
+
+  cursor: pointer;
+}
+
+.card-inner {
+  width: 100%;
+  height: 100%;
+
+  position: relative;
+
+  transition: transform 0.8s;
+
+  transform-style: preserve-3d;
+}
+
+.flashcard.flipped .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+
+  backface-visibility: hidden;
+ 
+  border-radius: 25px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+.app{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+
+}
+.card-front {
+  background: linear-gradient(135deg, #7b2ff7, #f107a3);
+  color: palevioletred;
+}
+.click{
+  position: absolute;
+  bottom: 20px;
+  font-size: 0.9rem;
+  color: black;
+}
+.card-back {
+  background: white;
+  color: #333;
+
+  transform: rotateY(180deg);
+}
+
+.card-front h2,
+.card-back h2 {
+  font-size: 2rem;
+  line-height: 1.5;
+}
+
+.nav-buttons {
+  margin-top: 100px;
+
+  display: flex;
+  gap: 50px;
+}
+
+button {
+  padding: 12px 20px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #7b2ff7;
+  color: white;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.corner-buttons {
+  position: absolute;
+
+  top: 30px;
+  right: 30px;
+}
+
+.stats {
+  margin-top: 40px;
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  width: 250px;
+
+  text-align: center;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.theme-btn {
+  position: absolute;
+  
+  top: 30px;
+  left: 30px;
+}
+
+
+
+
+
+
+
+/* LEFT */
+.flashcard-section {
+  flex: 3;
+  background: white;
+  border: 2px solid black;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+/* RIGHT */
+.stats-section {
+  flex: 1;
+  background: white;
+  border: 2px solid black;
+  border-radius: 20px;
+  padding: 20px;
+  height: fit-content;
+}
+
+.stats-section h2 {
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  border: 2px solid black;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background: #fafafa;
+}
+
+.stat-card p {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+/* TOP CONTROLS */
+.top-controls {
+  margin-bottom: 20px;
+}
+
+/* FLASHCARD */
+.flashcard {
+  background: linear-gradient(
+    to right,
+    #ff7edb,
+    #ff8ae2
+  );
+
+  border: 2px solid black;
+  border-radius: 24px;
+
+  min-height: 320px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+  text-align: center;
+
+  padding: 20px;
+}
+
+.flashcard h1 {
+  font-size: 42px;
+  max-width: 700px;
+}
+
+.flashcard p {
+  margin-top: 10px;
+  opacity: 0.7;
+}
+
+.category {
+  background: white;
+  border: 2px solid black;
+  padding: 8px 16px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+/* BUTTONS */
+.button-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+button {
+  padding: 12px 20px;
+  border-radius: 30px;
+  border: 2px solid black;
+  cursor: pointer;
+  font-weight: bold;
+  background: white;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+/* NAVIGATION */
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 60px;
+}
