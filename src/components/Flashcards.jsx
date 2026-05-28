@@ -1,11 +1,14 @@
 import { useState } from "react"
-
+<input
+  type="text"
+  placeholder="Search flashcards..."
+  className="search-input"
+  value={searchTerm}
+  onChange={(e) => setSearchTerm(e.target.value)}
+/>
 function Flashcard({ card }) {
   const [showAnswer, setShowAnswer] = useState(false)
-   const toggleAnswer = () => {
-   setShowAnswer(!showAnswer)
-    }
-
+  
   return (
     <div
       onClick={() => setShowAnswer(!showAnswer)}
