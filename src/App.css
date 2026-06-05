@@ -11,7 +11,7 @@ body {
   align-items: flex-start;
   gap: 40px;
   padding: 40px;
-  background: #f4f6fb;
+  background: #faedf7;
   color: #111;
   transition: background 0.4s, color 0.4s;
 }
@@ -124,7 +124,7 @@ body {
 }
 
 .category {
-  background: white;
+  background: rgb(211, 157, 199);
   border: 2px solid black;
   padding: 8px 16px;
   border-radius: 20px;
@@ -137,6 +137,7 @@ body {
   background: #1e1e1e;
   color: #f0f0f0;
   border-color: #f107a3;
+  transition: transform 0.4s, background 0.4s
 }
 
 /* BUTTONS */
@@ -146,7 +147,7 @@ button {
   border: 2px solid black;
   cursor: pointer;
   font-weight: bold;
-  background: white;
+  background: rgb(116, 61, 107);
   color: black;
   transition: transform 0.2s, background 0.3s, color 0.3s, border-color 0.3s;
 }
@@ -220,12 +221,16 @@ button:hover {
   width: 280px;
   position: sticky;
   top: 40px;
+  border:2px solid black;
+  border-radius: 20px;
+  padding: 20px;
+   background: #ffa3f0;
 }
 .app-container.dark h1{
   color: #f0f0f0;
 }
 .app-container.dark h2{
-  color: #f0f0f0;
+  color: #000000;
 }
 .stats-section h2 {
   margin-bottom: 20px;
@@ -238,12 +243,19 @@ button:hover {
   margin-bottom: 20px;
   background: #fafafa;
   transition: background 0.4s, border-color 0.4s, color 0.4s;
+
 }
 .app-container.dark h3{
-  background: #c90a89;
+  background: #1e1e1e;
 }
 .app-container.dark p{
-  background: #c90a89;
+  background:  #1e1e1e;
+}
+.app-container.dark .click{
+  background-color: rgb(108, 8, 117);
+  border: 2px solid rgb(50, 4, 54);
+  border-radius: 20px;
+  padding: 5px;
 }
 
 .app-container.dark .stat-card {
@@ -271,6 +283,12 @@ button:hover {
 }
 .allcards-page {
   padding: 30px;
+}
+.icons{
+  padding: 15px;
+  background-color:#cc0891;
+  border-radius: 20px;
+  margin-top: 10px;
 }
 
 .top-bar {

@@ -218,16 +218,24 @@ function Home({ cards, setCards }) {
         <div className="stat-card">
           <h3>Total Cards</h3>
           <p>{totalCards}</p>
+          <div className="icons">
+            <img src="../src/assets/layers.svg" alt="Total Cards"></img>
+          </div>
         </div>
 
         <div className="stat-card">
           <h3>Mastered</h3>
           <p>{masteredCount}</p>
+          <div className="icons">
+            <img src="../src/assets/brain.svg"alt="mastered"></img> </div>
         </div>
 
         <div className="stat-card">
           <h3>In Progress</h3>
           <p>{inProgress}</p>
+          <div className="icons">
+          <img src="../src/assets/book-open.svg"alt="In progress"></img>
+          </div>
         </div>
 
       </div>
